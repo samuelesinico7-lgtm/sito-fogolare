@@ -1,0 +1,304 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Trattoria Al Fogolare, carne e pesce a Brendola (Vicenza)</title>
+<meta name="description" content="Trattoria Al Fogolare, via Revese 29 a Brendola. La famiglia Formaggio, ristoratori da sette generazioni: carne cruda e alla brace, pesce, risotto al tarassaco. Prenota allo 0444 400686.">
+<meta name="theme-color" content="#F3C5B8">
+<!-- Proposta non ancora approvata dal locale: togli questa riga quando il sito va online -->
+<meta name="robots" content="noindex">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="it_IT">
+<meta property="og:title" content="Trattoria Al Fogolare, Brendola">
+<meta property="og:description" content="Sette generazioni accanto al fuoco. Carne cruda e alla brace, pesce e risotto al tarassaco.">
+<meta property="og:image" content="img/condivisione.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<!-- Quando il sito ha un dominio: aggiungi <link rel="canonical" href="https://..."> e l'indirizzo completo in og:image -->
+<link rel="icon" href="img/icona.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="img/icona-180.png">
+<link rel="preload" href="font/elsie-900.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="font/alegreya-400.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="font/alegreya-700.woff2" as="font" type="font/woff2" crossorigin>
+<script>
+  /* Se app.js non arriva, dopo 4 secondi la pagina si mostra comunque senza animazioni */
+  document.documentElement.classList.add('js');
+  if (!matchMedia('(prefers-reduced-motion: reduce)').matches) document.documentElement.classList.add('vivo');
+  setTimeout(function () { var h = document.documentElement; if (!h.classList.contains('pronto')) h.classList.remove('js', 'vivo'); }, 4000);
+</script>
+<link rel="stylesheet" href="css/stile.css">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Restaurant",
+  "name": "Trattoria Al Fogolare",
+  "telephone": "+39 0444 400686",
+  "servesCuisine": ["Cucina veneta", "Carne alla brace", "Pesce"],
+  "acceptsReservations": true,
+  "address": { "@type": "PostalAddress", "streetAddress": "Via Revese 29", "postalCode": "36040", "addressLocality": "Brendola", "addressRegion": "VI", "addressCountry": "IT" },
+  "geo": { "@type": "GeoCoordinates", "latitude": 45.4717782, "longitude": 11.4472378 },
+  "hasMap": "https://www.google.com/maps?cid=13975846085538934707",
+  "openingHoursSpecification": [
+    { "@type": "OpeningHoursSpecification", "dayOfWeek": ["Tuesday", "Wednesday", "Thursday", "Friday", "Saturday"], "opens": "19:30", "closes": "23:00" },
+    { "@type": "OpeningHoursSpecification", "dayOfWeek": ["Friday", "Saturday", "Sunday"], "opens": "12:00", "closes": "15:00" }
+  ]
+}
+</script>
+<script src="js/dati.js" defer></script>
+<script src="js/app.js" defer></script>
+</head>
+<body>
+<a class="salta" href="#contenuto">Vai al contenuto</a>
+
+<header class="testata" id="testata">
+  <a class="marchio" href="#inizio" aria-label="Al Fogolare, torna all'inizio">Al Fogolare</a>
+  <nav class="nav" id="nav" aria-label="Principale">
+    <ul>
+      <li><a href="#famiglia">La famiglia</a></li>
+      <li><a href="#brace">Cruda o alla brace</a></li>
+      <li><a href="#carta">La carta</a></li>
+      <li><a href="#dove">Dove siamo</a></li>
+    </ul>
+    <p class="nav-tel"><a href="tel:+390444400686">0444&nbsp;400686</a></p>
+  </nav>
+  <a class="tasto tasto-prenota" href="#prenota">Prenota</a>
+  <button class="apri-menu solo-js" id="apri-menu" type="button" aria-expanded="false" aria-controls="nav"><span class="solo-lettori">Menu</span><i></i><i></i></button>
+</header>
+
+<main id="contenuto">
+
+  <!-- ============ INIZIO: si entra nel focolare ============ -->
+  <section class="focolare" id="inizio" aria-labelledby="titolo">
+    <div class="scena">
+      <div class="fuoco"><img src="img/fuoco-1100.webp" srcset="img/fuoco-640.webp 640w, img/fuoco-1100.webp 1100w, img/fuoco-1900.webp 1900w" sizes="(max-aspect-ratio: 16/9) 178vh, 100vw" width="1900" height="1069" alt="Ceppi che bruciano in un camino di mattoni" fetchpriority="high"></div>
+      <canvas class="faville" data-volo="faville" aria-hidden="true"></canvas>
+      <div class="muro">
+        <div class="muro-alto">
+          <h1 id="titolo"><span>Sette generazioni</span> <span>accanto al fuoco</span></h1>
+          <p class="attacco">Trattoria a Brendola, ai piedi dei Colli Berici. Carne cruda e alla brace, pesce, piatti semplici fatti in casa.</p>
+          <div class="tasti">
+            <a class="tasto tasto-pieno" href="#prenota">Prenota un tavolo</a>
+            <a class="tasto" href="#carta">Guarda la carta</a>
+          </div>
+        </div>
+        <p class="mensola"><span data-stato>Chiuso il lunedì e la domenica sera</span></p>
+        <div class="bocca"><i></i><div class="vuoto"><b class="mantovana"></b></div><i></i></div>
+      </div>
+      <p class="fuoco-testo">Fogolare, in veneto, è il focolare: il fuoco di casa, quello su cui si cucina e attorno al quale ci si siede.</p>
+    </div>
+  </section>
+
+  <!-- ============ LA FAMIGLIA ============ -->
+  <section class="famiglia" id="famiglia" aria-labelledby="famiglia-t">
+    <div class="largo famiglia-griglia">
+      <figure class="famiglia-ceppo">
+        <svg class="ceppo" viewBox="0 0 640 640" role="img" aria-label="Un ceppo tagliato, con sette anelli"><path class="anello" pathLength="1" d="M370 311C370 315 370 319 369 322C368 326 366 329 364 332C362 335 360 338 357 340C354 342 351 344 348 345C344 347 341 348 337 349C334 349 330 349 327 349C323 348 320 347 316 346C313 345 310 343 307 340C304 338 302 335 300 332C298 329 297 326 296 322C295 319 294 315 294 311C294 308 294 304 295 301C296 297 298 294 300 291C302 288 304 285 307 283C310 280 313 278 316 277C319 275 323 274 327 274C330 273 334 274 337 274C341 275 345 275 348 277C351 278 354 281 357 283C359 285 362 288 364 291C366 294 367 297 369 301C370 304 370 308 370 311Z"/><path class="anello" pathLength="1" d="M409 313C409 320 408 328 406 335C404 342 400 349 396 355C392 361 387 367 381 372C375 376 369 380 362 383C355 385 348 387 341 388C334 389 326 390 319 389C312 389 304 387 298 384C291 381 284 377 279 372C273 367 268 361 264 355C260 349 257 342 254 335C252 328 251 320 252 313C252 306 253 298 255 291C258 284 261 277 265 271C269 265 274 259 279 254C285 250 291 245 298 242C304 239 312 236 319 235C326 234 334 235 341 236C348 237 355 240 362 243C369 246 375 250 381 254C387 259 392 264 396 270C400 276 404 283 406 291C408 298 409 305 409 313Z"/><path class="anello" pathLength="1" d="M453 314C452 326 450 338 447 349C443 360 439 372 432 381C426 391 416 399 407 405C398 412 388 418 377 422C367 427 356 430 345 432C334 433 322 434 311 433C300 432 287 431 277 426C266 422 256 415 247 408C238 400 230 391 224 381C217 372 212 360 209 349C206 338 205 326 205 314C205 303 207 291 210 280C214 269 220 259 227 249C233 240 240 230 249 223C257 215 267 208 277 203C288 198 299 195 311 193C322 192 334 193 345 195C356 197 368 200 378 205C388 209 399 215 408 222C417 230 425 238 432 248C438 257 444 268 447 279C451 290 453 303 453 314Z"/><path class="anello" pathLength="1" d="M489 316C489 331 487 347 483 362C479 376 471 391 462 403C454 416 442 427 430 436C418 445 404 451 390 457C377 462 362 465 348 467C333 470 319 472 304 471C289 471 273 469 259 463C244 458 231 449 219 439C208 429 197 417 189 404C181 391 175 376 171 361C167 347 165 331 165 316C165 301 169 285 173 271C178 257 184 242 193 230C201 218 212 207 223 197C234 187 246 177 260 171C273 164 288 159 303 157C318 155 334 156 349 159C363 161 377 168 391 174C404 180 418 187 430 196C441 205 453 216 462 228C471 240 480 255 484 269C489 284 489 300 489 316Z"/><path class="anello" pathLength="1" d="M537 317C537 337 534 358 528 377C521 396 511 414 499 430C488 445 473 460 457 471C441 482 423 489 406 496C388 502 370 508 352 511C334 515 314 519 295 518C276 517 256 514 237 507C219 500 201 490 186 477C171 464 157 448 147 431C137 414 129 395 123 376C118 357 115 337 115 317C116 298 120 277 126 259C133 241 143 224 154 208C165 192 178 178 192 165C206 152 221 139 239 130C256 121 276 115 295 113C314 111 334 113 353 116C372 120 390 126 408 134C425 142 442 152 457 163C473 175 488 188 500 204C512 220 522 238 528 257C534 276 537 297 537 317Z"/><path class="anello" pathLength="1" d="M575 319C575 342 569 367 562 389C555 412 546 435 532 453C518 472 499 488 480 501C461 513 439 522 418 529C397 537 376 542 355 546C333 550 311 554 288 554C266 553 241 552 219 545C197 537 175 524 157 509C139 494 123 475 111 454C98 434 90 411 84 388C78 366 74 342 75 319C76 296 81 272 89 250C96 229 109 208 122 190C134 171 149 153 166 138C182 123 201 108 221 98C242 88 265 80 287 78C310 75 334 78 356 83C378 87 399 96 419 105C440 114 460 124 479 138C497 151 515 167 530 185C544 203 558 225 566 247C574 269 576 295 575 319Z"/><path class="anello" pathLength="1" d="M619 320C618 348 612 377 603 403C594 429 581 456 565 477C548 499 526 518 504 532C481 546 455 555 431 563C407 571 383 576 358 581C332 587 307 595 280 596C254 597 224 596 198 588C172 579 146 563 125 545C104 527 86 504 71 480C57 456 47 429 40 402C33 376 29 347 30 320C31 293 37 265 46 240C55 214 71 191 86 169C101 147 117 126 136 108C155 90 178 73 202 61C226 49 253 41 279 38C306 34 334 36 360 41C386 47 410 59 434 70C458 81 481 94 503 109C525 124 549 141 566 162C583 183 596 210 605 236C614 263 619 292 619 320Z"/><path class="fenditura" d="M336 306C366 268 392 246 424 196M330 328C312 372 290 396 262 452"/></svg>
+        <figcaption>Sette anelli, uno per generazione.</figcaption>
+      </figure>
+      <div>
+        <h2 id="famiglia-t" data-titolo>La famiglia Formaggio</h2>
+        <p class="intro" data-entra>Ristoratori da sette generazioni. Oggi in cucina, ai dolci e in cantina ci sono loro.</p>
+        <dl class="persone">
+          <div data-entra><dt>Davide</dt><dd>Sta in cucina. Carni crude e alla brace, pesce, piatti semplici fatti in casa.</dd></div>
+          <div data-entra><dt>Cristina</dt><dd>Fa i dolci. Tieni un po’ di posto per la fine.</dd></div>
+          <div data-entra><dt>Marco</dt><dd>Sceglie i vini. Le etichette sono duecento, tutte italiane.</dd></div>
+        </dl>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ CRUDA O ALLA BRACE ============ -->
+  <section class="brace" id="brace" aria-labelledby="brace-t">
+    <div class="largo">
+      <h2 id="brace-t" data-titolo>Cruda o alla brace?</h2>
+      <p class="intro" data-entra>La carne qui si mangia in tutti e due i modi. <span class="solo-js">Trascina e scegli da che parte stare.</span></p>
+    </div>
+    <div class="confronto" id="confronto" style="--v: 50">
+      <img src="img/cruda-1000.webp" srcset="img/cruda-640.webp 640w, img/cruda-1000.webp 1000w, img/cruda-1500.webp 1500w" sizes="(min-width: 1500px) 1400px, 100vw" width="1500" height="1000" loading="lazy" alt="Una costata di manzo cruda su un tagliere di legno, con rosmarino">
+      <img class="cotta" src="img/brace-1000.webp" srcset="img/brace-640.webp 640w, img/brace-1000.webp 1000w, img/brace-1500.webp 1500w" sizes="(min-width: 1500px) 1400px, 100vw" width="1500" height="1000" loading="lazy" alt="Una bistecca alla brace, con i segni della griglia, su un tagliere di legno">
+      <input class="solo-js" type="range" min="0" max="100" value="50" step="1" aria-label="Dalla carne cruda a quella alla brace">
+      <span class="maniglia solo-js" aria-hidden="true"><svg viewBox="0 0 32 32"><path d="M12 9l-6 7 6 7M20 9l6 7-6 7"/></svg></span>
+    </div>
+    <div class="largo brace-piatti">
+      <div data-entra><h3>Cruda</h3><p>Costata di manzo, oppure tagliata con sale e pepe.</p></div>
+      <div data-entra><h3>Alla brace</h3><p>Sottofiletto alla Cesare, cioè scamone di manzo, oppure tagliata alla griglia.</p></div>
+    </div>
+  </section>
+
+  <!-- ============ IL TARASSACO ============ -->
+  <section class="tarassaco" id="tarassaco" aria-labelledby="tarassaco-t">
+    <img class="tarassaco-foto" src="img/prato-1100.webp" srcset="img/prato-640.webp 640w, img/prato-1100.webp 1100w, img/prato-1900.webp 1900w" sizes="(max-aspect-ratio: 3/2) 150vh, 100vw" width="1900" height="1267" loading="lazy" alt="Un prato di tarassaco, con i fiori gialli e i soffioni bianchi">
+    <canvas class="semi" data-volo="semi" aria-hidden="true"></canvas>
+    <div class="largo tarassaco-testo">
+      <h2 id="tarassaco-t" data-titolo>Risotto al tarassaco</h2>
+      <p class="intro" data-entra>È il fiore giallo dei prati, quello che diventa soffione. Qui finisce nel risotto, e per l’Accademia Italiana della Cucina è il piatto da non perdere.</p>
+      <button class="tasto tasto-giallo solo-js" id="soffia" type="button">Soffia</button>
+    </div>
+  </section>
+
+  <!-- ============ LA CARTA ============ -->
+  <section class="carta" id="carta" aria-labelledby="carta-t">
+    <div class="largo carta-griglia">
+      <div class="carta-testa">
+        <h2 id="carta-t" data-titolo>La carta</h2>
+        <p class="intro" id="carta-intro" data-entra>La carta intera ti aspetta a tavola. Questi sono i piatti raccontati dalla guida dell’Accademia Italiana della Cucina e da chi ci ha mangiato.</p>
+      </div>
+      <div class="indice solo-js"><nav id="indice" aria-label="Categorie della carta"></nav><div class="vetrina" id="vetrina" aria-hidden="true"></div></div>
+      <div class="carta-lista">
+        <div class="filtri solo-js" id="filtri" role="group" aria-label="Filtra i piatti"></div>
+        <div id="piatti"><noscript><p>Per conoscere i piatti del giorno chiama lo <a href="tel:+390444400686">0444&nbsp;400686</a>.</p></noscript></div>
+        <div id="carta-sotto"></div>
+      </div>
+    </div>
+    <b class="mantovana" aria-hidden="true"></b>
+  </section>
+
+  <!-- ============ A TAVOLA ============ -->
+  <section class="tavola" id="tavola" aria-labelledby="tavola-t">
+    <div class="largo tavola-griglia">
+      <figure class="tavola-foto" data-foto><img src="img/tavola-1100.webp" srcset="img/tavola-640.webp 640w, img/tavola-1100.webp 1100w" sizes="(min-width: 900px) 40vw, 90vw" width="1100" height="1376" loading="lazy" alt="Un piatto di carne servito a un tavolo con la panca di velluto verde"></figure>
+      <div>
+        <h2 id="tavola-t" data-titolo>Quaranta posti</h2>
+        <p class="intro" data-entra>La sala è piccola, quindi conviene prenotare.</p>
+        <ul class="servizi">
+          <li data-entra>I cani sono ben accetti.</li>
+          <li data-entra>C’è un menu per celiaci.</li>
+          <li data-entra>Su richiesta, menu per bambini e vegetariani.</li>
+          <li data-entra>Si parcheggia comodi.</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ LE FOTO DEL LOCALE: compare quando ce ne sono almeno tre in dati.js ============ -->
+  <section class="galleria" id="galleria" aria-labelledby="galleria-t" hidden>
+    <div class="largo"><h2 id="galleria-t" data-titolo>Dentro al Fogolare</h2></div>
+    <ul class="galleria-riga" id="galleria-riga"></ul>
+  </section>
+
+  <!-- ============ RECENSIONI ============ -->
+  <section class="recensioni" id="recensioni" aria-labelledby="recensioni-t">
+    <div class="largo">
+      <div class="recensioni-testa">
+        <h2 id="recensioni-t" data-titolo>Chi c’è stato</h2>
+        <p class="voto"><a href="https://www.google.com/maps?cid=13975846085538934707" target="_blank" rel="noopener"><strong>4,7</strong> <span>su 5 nelle recensioni Google</span></a></p>
+      </div>
+      <div class="frasi solo-js" id="frasi"></div>
+      <p class="recensioni-fonte">Recensioni pubblicate su <a href="https://www.sluurpy.it/brendola/ristorante/76440/trattoria-al-fogolare" target="_blank" rel="noopener">Sluurpy</a>, riportate come sono state scritte. Voto rilevato a dicembre 2026.</p>
+    </div>
+  </section>
+
+  <!-- ============ PRENOTA ============ -->
+  <section class="prenota" id="prenota" aria-labelledby="prenota-t">
+    <div class="largo prenota-griglia">
+      <div class="prenota-testa">
+        <h2 id="prenota-t" data-titolo>Prenota</h2>
+        <p class="intro" data-entra>Si fa per telefono. <span class="solo-js">Scegli giorno e ora qui, così quando chiami hai già tutto davanti.</span></p>
+      </div>
+      <div class="calendario solo-js" id="calendario">
+        <div class="mese">
+          <button type="button" id="mese-prima" aria-label="Mese precedente"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M15 5l-7 7 7 7"/></svg></button>
+          <h3 id="mese-nome" aria-live="polite">Calendario</h3>
+          <button type="button" id="mese-dopo" aria-label="Mese successivo"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 5l7 7-7 7"/></svg></button>
+        </div>
+        <div class="giorni-nomi" aria-hidden="true"><span>lun</span><span>mar</span><span>mer</span><span>gio</span><span>ven</span><span>sab</span><span>dom</span></div>
+        <div class="giorni" id="giorni" role="group" aria-labelledby="mese-nome"></div>
+        <p class="piccolo" id="festivi">Il puntino segna i festivi: al telefono chiedi se sono aperti.</p>
+      </div>
+      <div class="tavolo">
+        <fieldset class="pasto solo-js" id="pasto"><legend>Quando</legend>
+          <label><input type="radio" name="pasto" value="pranzo"><span>Pranzo<small></small></span></label>
+          <label><input type="radio" name="pasto" value="cena"><span>Cena<small></small></span></label>
+        </fieldset>
+        <div class="quanti solo-js" role="group" aria-labelledby="quanti-t">
+          <span id="quanti-t">Quanti siete</span>
+          <button type="button" id="meno" aria-label="Una persona in meno">−</button>
+          <output id="persone" aria-live="polite">2</output>
+          <button type="button" id="piu" aria-label="Una persona in più">+</button>
+        </div>
+        <p class="riepilogo solo-js" id="riepilogo" aria-live="polite"></p>
+        <div class="tasti">
+          <a class="tasto tasto-giallo" href="tel:+390444400686">Chiama&nbsp;0444&nbsp;400686</a>
+          <button class="tasto solo-js" id="agenda" type="button">Salva in agenda</button>
+          <button class="tasto solo-js" id="copia" type="button">Copia il numero</button>
+        </div>
+        <p class="piccolo">Il tavolo è tuo quando te lo confermano al telefono.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ DOVE ============ -->
+  <section class="dove" id="dove" aria-labelledby="dove-t">
+    <div class="largo dove-griglia">
+      <div>
+        <h2 id="dove-t" data-titolo>Ai piedi dei Berici</h2>
+        <address data-entra>Via Revese 29<br>36040 Brendola (VI)</address>
+        <p class="dove-tel" data-entra><a href="tel:+390444400686">0444&nbsp;400686</a></p>
+        <div class="tasti" data-entra>
+          <a class="tasto tasto-pieno" href="https://www.google.com/maps/dir/?api=1&amp;destination=Trattoria+Al+Fogolare%2C+Via+Revese+29%2C+36040+Brendola" target="_blank" rel="noopener">Indicazioni stradali</a>
+          <button class="tasto solo-js" id="mostra-mappa" type="button">Mostra la mappa</button>
+        </div>
+      </div>
+      <div data-entra>
+        <h3>Orari</h3>
+        <table class="orari">
+          <thead class="solo-lettori"><tr><th scope="col">Giorno</th><th scope="col">Pranzo</th><th scope="col">Cena</th></tr></thead>
+          <tbody id="orari">
+            <tr><th scope="row">Lunedì</th><td colspan="2">chiuso</td></tr>
+            <tr><th scope="row">Martedì</th><td></td><td>19:30 – 23:00</td></tr>
+            <tr><th scope="row">Mercoledì</th><td></td><td>19:30 – 23:00</td></tr>
+            <tr><th scope="row">Giovedì</th><td></td><td>19:30 – 23:00</td></tr>
+            <tr><th scope="row">Venerdì</th><td>12:00 – 15:00</td><td>19:30 – 23:00</td></tr>
+            <tr><th scope="row">Sabato</th><td>12:00 – 15:00</td><td>19:30 – 23:00</td></tr>
+            <tr><th scope="row">Domenica</th><td>12:00 – 15:00</td><td></td></tr>
+          </tbody>
+        </table>
+        <p class="piccolo" id="ferie">Ferie dal 15 luglio al 26 agosto.</p>
+      </div>
+    </div>
+    <div class="mappa" id="mappa" hidden></div>
+    <svg class="colli" viewBox="0 0 1600 400" preserveAspectRatio="xMidYMax slice" aria-hidden="true"><path fill="#C9D8C4" d="M-160 106C-133 104 -53 91 0 93C53 96 107 120 160 120C213 121 267 103 320 98C373 93 427 86 480 90C533 94 587 108 640 121C693 134 747 162 800 168C853 175 907 160 960 158C1013 155 1067 163 1120 154C1173 146 1227 108 1280 104C1333 101 1387 133 1440 133C1493 134 1547 115 1600 109C1653 104 1733 101 1760 100V420H-160Z"/><path fill="#7FA38B" d="M-160 193C-133 192 -53 191 0 187C53 184 107 166 160 171C213 177 267 222 320 221C373 219 427 167 480 162C533 158 587 186 640 196C693 206 747 228 800 223C853 218 907 171 960 167C1013 164 1067 194 1120 200C1173 206 1227 210 1280 204C1333 198 1387 167 1440 165C1493 162 1547 180 1600 188C1653 195 1733 206 1760 210V420H-160Z"/><path fill="#3C6B56" d="M-200 251C-167 254 -67 266 0 268C67 271 133 267 200 266C267 265 333 264 400 261C467 259 533 251 600 253C667 255 733 268 800 271C867 275 933 273 1000 272C1067 270 1133 264 1200 262C1267 261 1333 264 1400 262C1467 261 1533 256 1600 254C1667 251 1767 247 1800 246V420H-160Z"/><g fill="#17352B"><path d="M1018 262c-9-16-7-46 0-74c7 28 9 58 0 74z"/><path d="M1042 266c-9-16-7-46 0-60c7 14 9 44 0 60z"/><path d="M1190 262c-9-16-7-46 0-66c7 20 9 50 0 66z"/><path d="M1078 262v-44l44-24 44 24v44z"/><path d="M1140 206v-34h12v40z"/><rect x="1112" y="236" width="18" height="26" fill="#FFD21F"/></g><path fill="#0E211B" d="M-220 324C-183 324 -73 325 0 326C73 327 147 333 220 331C293 329 367 317 440 316C513 315 587 323 660 326C733 329 807 332 880 333C953 334 1027 337 1100 333C1173 330 1247 314 1320 313C1393 312 1467 324 1540 326C1613 328 1723 325 1760 325V420H-160Z"/></svg>
+  </section>
+</main>
+
+<footer class="piede">
+  <div class="largo piede-griglia">
+    <p class="piede-nome">Al Fogolare</p>
+    <nav aria-label="A fondo pagina">
+      <ul>
+        <li><a href="#famiglia">La famiglia</a></li>
+        <li><a href="#brace">Cruda o alla brace</a></li>
+        <li><a href="#carta">La carta</a></li>
+        <li><a href="#recensioni">Recensioni</a></li>
+      </ul>
+      <ul>
+        <li><a href="#prenota">Prenota</a></li>
+        <li><a href="#dove">Dove siamo</a></li>
+        <li><a href="tel:+390444400686">0444&nbsp;400686</a></li>
+        <li><a href="https://www.google.com/maps?cid=13975846085538934707" target="_blank" rel="noopener">Google Maps</a></li>
+      </ul>
+    </nav>
+  </div>
+  <p class="largo piede-bozza" data-bozza>Bozza da approvare con il locale: carta con prezzi e allergeni, ferie, nomi e ruoli, foto, partita IVA. Le immagini sono d’atmosfera.</p>
+  <div class="largo piede-legale">
+    <p>© <span id="anno">2026</span> Trattoria Al Fogolare, via Revese 29, 36040 Brendola (VI)<span id="piva"></span></p>
+    <p><button class="solo-js" type="button" data-apri="privacy">Privacy e cookie</button> <button class="solo-js" type="button" data-apri="crediti">Crediti delle foto</button> <a href="#inizio">Torna su</a></p>
+  </div>
+</footer>
+
+<dialog class="foglio" id="privacy" aria-labelledby="privacy-t">
+  <h2 id="privacy-t">Privacy e cookie</h2>
+  <p>Questo sito non usa cookie, non traccia le visite e non raccoglie dati. Il giorno e le persone che scegli in Prenota restano sul tuo dispositivo.</p>
+  <p>La mappa di Google si carica solo se premi "Mostra la mappa": da quel momento valgono le regole di Google. I collegamenti esterni portano a siti con le proprie informative.</p>
+  <p data-bozza>Bozza: mancano i dati del titolare. Il testo va fatto verificare prima di andare online.</p>
+  <button class="tasto tasto-pieno" type="button" data-chiudi>Chiudi</button>
+</dialog>
+<dialog class="foglio" id="crediti" aria-labelledby="crediti-t">
+  <h2 id="crediti-t">Crediti delle foto</h2>
+  <p>Le immagini sono d’atmosfera e vengono da Pexels, che ne permette l’uso gratuito: <a href="https://www.pexels.com/photo/burning-firewoods-266604/" target="_blank" rel="noopener">il fuoco</a> di Pixabay, <a href="https://www.pexels.com/photo/raw-steak-on-cutting-board-17481109/" target="_blank" rel="noopener">la costata cruda</a> di Luis Merlos Vega, <a href="https://www.pexels.com/photo/grilled-meat-on-brown-wooden-chopping-board-7741852/" target="_blank" rel="noopener">la carne alla brace</a> di Emre Vonal, <a href="https://www.pexels.com/photo/dandelions-on-grass-6205197/" target="_blank" rel="noopener">il prato</a> di Tiut Vladut, <a href="https://www.pexels.com/photo/gourmet-dish-presentation-in-elegant-setting-39193004/" target="_blank" rel="noopener">la tavola</a>, <a href="https://www.pexels.com/photo/uncooked-pasta-in-close-up-view-4039607/" target="_blank" rel="noopener">i tortellini</a>, <a href="https://www.pexels.com/photo/grilled-steak-on-elegant-dinner-plate-39452690/" target="_blank" rel="noopener">il filetto</a>, <a href="https://www.pexels.com/photo/plate-of-fresh-seafood-with-prawns-and-oysters-37238850/" target="_blank" rel="noopener">il crudo</a>, <a href="https://www.pexels.com/photo/delicious-tiramisu-dessert-with-wooden-spoons-33419744/" target="_blank" rel="noopener">il tiramisù</a> di Soumyojit Sinha e <a href="https://www.pexels.com/photo/a-grayscale-of-bottles-of-wine-13570573/" target="_blank" rel="noopener">la cantina</a>. Alcune sono state ritagliate e ritoccate.</p>
+  <p>I caratteri sono Elsie Swash Caps e Alegreya Sans, con licenza libera OFL.</p>
+  <button class="tasto tasto-pieno" type="button" data-chiudi>Chiudi</button>
+</dialog>
+<div class="avviso" id="avviso" role="status"></div>
+</body>
+</html>
